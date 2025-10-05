@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>Курс JavaScript</title>
+	<script>
+        //1.7
+		// инициализация переменных
+		let name  = 'Василий';
+		let login = 'vasya123'; 
+		let age = '18';
+		let email = 'vasya123@mail.ru';
+
+		// 1.8
+		let surname = "Ломоносов";
+		let namee = "Михаил ";
+		let patronymic = "Васильевич";
+		let ocupation = "Профессор химии";
+		let degree = "Высшее";
+		let category = "Высшая";
+		let education = "Петербургская Академия наук";
+		let discipline = "Химия, Физика";
+		let note = "Как преподаватель отличался вниманием к практике, использованию опытов и наглядных методов обучения, сочетал классическое и естественнонаучное образование, а также развивал самостоятельность и познавательную активность учеников, заложив основы современной педагогики в России.";
+	</script>
+</head>
+
+<body>
+	<header>
+		<h1 align = "center">Введение в JavaScript</h1>
+	</header>
+	<div class="content">
+		<script>
+			// 1.6
+			document.write("<h1>Я не для ангелов и рая</h1>");
+			document.write("<h3>М. Ю. Лермонтов</h3>");
+			document.write("Я не для ангелов и рая</br>");
+			document.write("Всесильным богом сотворен;<br>");
+			document.write("Но для чего живу, страдая,<br>");
+			document.write("Про это больше знает он,<br>");
+			document.write("Как демон мой, я зла избранник,<br>");
+			document.write("Как демон, с гордою душой...<br>");
+            //конец 1.6
+
+		//1.7
+			// выведем значения переменных
+			console.log("Исходные значения переменных");
+			console.log('Имя: ' + name);
+			console.log('Логин:' + login);
+			console.log('Возраст:' + age);
+			console.log('E-mail:' + email);
+			// переопределим значения переменных
+			name = 'Анна';
+			login = 'anyta987';
+			age = '17';
+			email = 'anyta987@mail.ru';
+			// выведем новые значения переменных
+			console.log("Новые значения переменных");
+			console.log('Имя: ' + name);
+			console.log('Логин:' + login);
+			console.log('Возраст:' + age);
+			console.log('E-mail:' + email);
+//конец 1.7
+
+			//  1.8
+			document.write("<h3>" + surname + " ");
+			document.write(namee + " ");
+			document.write(patronymic + "</h3>");
+			document.write("<i>Должность: </i>" + ocupation + "<br>");
+			document.write("<i>Уровень образования: </i>" + degree + "<br>");
+			document.write("<i>Категория: </i>" + category + "<br>");
+			document.write("<i>Образование: </i>" + education + "<br>");
+			document.write("<i>Дисциплина: </i>" + discipline + "<br>");
+			document.write("<i>Примечание: </i>" + note);
+		</script>
+	</div>
+</body>
+</html>
